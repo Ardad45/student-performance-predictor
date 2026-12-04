@@ -2,7 +2,7 @@
 
 A data science mini project that analyzes what affects students' exam marks and predicts subject scores using machine learning. It includes a web app built with Streamlit.
 
-**🌐 Live App:** (link will be added after deployment)
+**🌐 Live App:** ( https://ardad45-student-performance-predictor-app-extended-jqrlri.streamlit.app/ )
 
 ---
 
